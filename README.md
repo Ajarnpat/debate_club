@@ -1,0 +1,2 @@
+# Debate Club
+Upload the contents of this folder to the root of a GitHub repository. In Settings → Pages, publish from main / (root). The root index.html is the homepage. Add future activities in separate folders with their own index.html, then add links to the homepage. Test bells before use. No external dependencies. For offline use, open index.html; folder links are intended for web servers, so open each subfolder index.html directly if needed.
